@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "talaria-intelligence-design-system-mrnmrirc",
+  "title": "Talaria Intelligence — Design System",
+  "version": "0.1.0",
+  "description": "> *Most models tell you a trial will fail. Ours tells you what to change.*",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}

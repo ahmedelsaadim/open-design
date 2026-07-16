@@ -1,0 +1,26 @@
+{
+  "candidateId": "678004e8-30b1-4df0-afbc-0c96c10cfe1e",
+  "projectId": "brand-product-cd57f9",
+  "runId": "faf9aa43-ceaf-4a98-8bad-9821bb15ad3a",
+  "conversationId": "88508973-e5f3-4888-a1d9-6f3c9748b329",
+  "provenance": {
+    "summary": "Detected from README.md, SKILL.md after a successful run.",
+    "detectedAt": 1784212924664
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 8194,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 3297,
+      "copied": true
+    }
+  ]
+}
