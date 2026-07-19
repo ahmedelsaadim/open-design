@@ -1,0 +1,110 @@
+{
+  "candidateId": "24f8d79d-ac54-4b24-a0b1-be765290b593",
+  "projectId": "0bc2b077-bf50-463c-9a96-ff3a4c785e2c",
+  "runId": "55e0c1a6-6fcf-465b-a349-a2df63745329",
+  "conversationId": "78345c8a-0d7a-46e4-851b-a3cb180d7f9b",
+  "provenance": {
+    "summary": "Detected from context/source-context.md, README.md, SKILL.md, ui_kits/app/README.md, plugin-source/source-project-context-mro04f2p/references/source-4-README.md, plugin-source/source-project-context-mro04f2p/references/source-3-SKILL.md, plugin-source/source-project-context-mro04f2p/references/source-2-README.md, plugin-source/source-project-context-mro04f2p/references/source-1-source-context.md, plugin-source/source-project-context-mro04f2p/SKILL.md, plugin-source/source-project-context-mro04cmh/references/source-4-README.md, plugin-source/source-project-context-mro04cmh/references/source-3-SKILL.md, plugin-source/source-project-context-mro04cmh/references/source-2-README.md, plugin-source/source-project-context-mro04cmh/references/source-1-source-context.md, plugin-source/source-project-context-mro04cmh/SKILL.md after a successful run.",
+    "detectedAt": 1784236222896
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "context/source-context.md",
+      "label": "context/source-context.md",
+      "size": 1910,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 10272,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 8879,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "ui_kits/app/README.md",
+      "label": "ui_kits/app/README.md",
+      "size": 6711,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/source-project-context-mro04f2p/references/source-4-README.md",
+      "label": "plugin-source/source-project-context-mro04f2p/references/source-4-README.md",
+      "size": 6711,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/source-project-context-mro04f2p/references/source-3-SKILL.md",
+      "label": "plugin-source/source-project-context-mro04f2p/references/source-3-SKILL.md",
+      "size": 8879,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/source-project-context-mro04f2p/references/source-2-README.md",
+      "label": "plugin-source/source-project-context-mro04f2p/references/source-2-README.md",
+      "size": 10272,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/source-project-context-mro04f2p/references/source-1-source-context.md",
+      "label": "plugin-source/source-project-context-mro04f2p/references/source-1-source-context.md",
+      "size": 1910,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/source-project-context-mro04f2p/SKILL.md",
+      "label": "plugin-source/source-project-context-mro04f2p/SKILL.md",
+      "size": 2005,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/source-project-context-mro04cmh/references/source-4-README.md",
+      "label": "plugin-source/source-project-context-mro04cmh/references/source-4-README.md",
+      "size": 6711,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/source-project-context-mro04cmh/references/source-3-SKILL.md",
+      "label": "plugin-source/source-project-context-mro04cmh/references/source-3-SKILL.md",
+      "size": 8879,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/source-project-context-mro04cmh/references/source-2-README.md",
+      "label": "plugin-source/source-project-context-mro04cmh/references/source-2-README.md",
+      "size": 10272,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/source-project-context-mro04cmh/references/source-1-source-context.md",
+      "label": "plugin-source/source-project-context-mro04cmh/references/source-1-source-context.md",
+      "size": 1910,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "plugin-source/source-project-context-mro04cmh/SKILL.md",
+      "label": "plugin-source/source-project-context-mro04cmh/SKILL.md",
+      "size": 2005,
+      "copied": true
+    }
+  ]
+}
